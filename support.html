@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · RotaSail</title>
+<style>
+  :root { color-scheme: light dark; --accent: #d98912; --bg: #ffffff; --fg: #18202f; --muted: #5c6678; --card: #f6f7f9; --line: #e4e7ec; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0c111c; --fg: #eef1f6; --muted: #9aa5b8; --card: #131a29; --line: #222c40; --accent: #faa81e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 780px; margin: 0 auto; padding: 48px 22px 80px; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 34px; flex-wrap: wrap; }
+  .brand { font-weight: 800; letter-spacing: -0.02em; font-size: 18px; }
+  .brand span { color: var(--accent); }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 16px; }
+  nav a:hover { color: var(--accent); }
+  h1 { font-size: 34px; line-height: 1.2; letter-spacing: -0.025em; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 30px; }
+  h2 { font-size: 21px; margin: 38px 0 10px; }
+  h3 { font-size: 17px; margin: 22px 0 4px; }
+  p { margin: 0 0 10px; }
+  a { color: var(--accent); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin: 14px 0 22px; }
+  footer { margin-top: 46px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div class="brand">Rota<span>Sail</span></div>
+    <nav>
+      <a href="index.html">Privacy</a>
+      <a href="es.html">Español</a>
+      <a href="support.html" aria-current="page">Support</a>
+    </nav>
+  </div>
+
+  <h1>Support</h1>
+  <p class="sub">RotaSail — rota &amp; pay tracker for shift workers.</p>
+
+  <div class="card">
+    Questions, bug reports, or feature requests? Open an issue at
+    <a href="https://github.com/rg8mv8vvny-hub/rotasail-legal/issues">github.com/rg8mv8vvny-hub/rotasail-legal/issues</a>.
+    Please do not include personal or payroll details in a public issue.
+  </div>
+
+  <h2>Common questions</h2>
+  <h3>Do I need an account?</h3>
+  <p>No. There is no sign-up, no login, and no cloud account. Everything is stored on your device.</p>
+  <h3>How are overtime and differentials calculated?</h3>
+  <p>Open the Pay tab → Pay rules. You set your hourly rate, daily and weekly overtime thresholds and multipliers, night window and extra, weekend extra, and holiday multiplier. RotaSail applies those rules to your scheduled shifts. It is an estimate, not a pay stub.</p>
+  <h3>Why does my pay estimate differ from my paycheck?</h3>
+  <p>Common reasons: unpaid breaks, premiums your employer includes or excludes, local laws, rounding, or a different overtime rule. Adjust your pay rules or check the breakdown; always rely on your official pay stub as the source of truth.</p>
+  <h3>How do I import a rota from a photo?</h3>
+  <p>Rota tab → Import rota from photo. Pick an image of your rota; the app reads dates and D/N/O codes on-device, shows what it found, and lets you review before applying. You can also build any cycle by tapping the cycle cells (Off → Day → Night).</p>
+  <h3>Where is my data stored?</h3>
+  <p>On your device only. The app has no analytics and no ads. Deleting the app deletes its data. See the <a href="index.html">Privacy Policy</a>.</p>
+  <h3>Reminders are not showing up.</h3>
+  <p>Go to iOS Settings → Notifications → RotaSail and allow notifications, then turn on Shift reminders in the app’s Pay tab → Preferences.</p>
+
+  <h2>Español</h2>
+  <p>¿Preguntas, errores o sugerencias? Abre un caso en
+    <a href="https://github.com/rg8mv8vvny-hub/rotasail-legal/issues">github.com/rg8mv8vvny-hub/rotasail-legal/issues</a>.
+    No incluyas datos personales ni de nómina en un caso público.</p>
+  <p><strong>Preguntas frecuentes:</strong> no necesitas cuenta ni conexión para usar la app; tus datos se guardan solo en tu dispositivo; las estimaciones no sustituyen tu recibo de pago. La app puede cambiar de idioma en Pago → Preferencias → Idioma (Sistema / English / Español).</p>
+
+  <footer>RotaSail support · Static page, no cookies.</footer>
+</main>
+</body>
+</html>
