@@ -8,21 +8,16 @@
 
 品牌名已定稿为 **RotaSail**。页面里的品牌/仓库名（`rotasail-legal`）已由 `_tools/apply_brand.py` 替换；改品牌重跑该脚本即可。
 
-## 发布（需要用户确认再执行，会建公开仓库）
+## 发布状态：✅ 已上线（2026-12-21，用户确认后推的）
 
-```bash
-cd "出海App/30_上架/隐私政策"
-git init -b main
-git add .
-git commit -m "Add privacy policy and support pages"
-gh repo create rotasail-legal --public --source=. --push
-gh api -X POST repos/rg8mv8vvny-hub/rotasail-legal/pages -f 'source[branch]=main' -f 'source[path]=/'   # 开启 Pages
-```
-
-开启后 URL：
-- 隐私政策（EN）：`https://rg8mv8vvny-hub.github.io/rotasail-legal/`
+- 仓库：`https://github.com/rg8mv8vvny-hub/rotasail-legal`（公开）· Pages 已开（legacy build，main /）
+- 隐私政策（EN）：`https://rg8mv8vvny-hub.github.io/rotasail-legal/`（**已填进 ASO 文案**）
 - 隐私政策（ES）：`https://rg8mv8vvny-hub.github.io/rotasail-legal/es.html`
-- 支持页：`https://rg8mv8vvny-hub.github.io/rotasail-legal/support.html`
+- 支持页：`https://rg8mv8vvny-hub.github.io/rotasail-legal/support.html`（**已填进 ASO 文案**）
+
+> 避坑：本机全局 git 配了 `url.https://gh-proxy.com/https://github.com/.insteadof https://github.com/`，且 github.com 直连不通 → `git push` 会失败（gh-proxy 不接受带凭据的 push）。
+> 本次是用 **GitHub Contents API**（`PUT /repos/<owner>/<repo>/contents/<path>`，base64 内容）逐个文件写上去的；本地 git 用 `git fetch https://gh-proxy.com/https://github.com/rg8mv8vvny-hub/rotasail-legal.git main` 对齐了远端。
+> 以后改页面：直接改本地 3 个 HTML / README → 再用 Contents API PUT 同名文件（带 `sha`）→ Pages 约 1 分钟自动重建。
 
 ## App Store Connect 隐私营养标签
 
